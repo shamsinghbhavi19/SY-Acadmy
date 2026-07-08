@@ -1,0 +1,12 @@
+# Ignore installed packages
+Backend/node_modules/
+
+# Ignore environment variables
+Backend/.env
+
+# Ignore log files
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db

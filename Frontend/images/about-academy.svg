@@ -1,0 +1,37 @@
+<svg viewBox="0 0 900 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="aboutBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#E9F5EE"/>
+    </linearGradient>
+    <linearGradient id="woodFloor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8B072"/>
+      <stop offset="100%" stop-color="#C79A5B"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="700" fill="url(#aboutBg)"/>
+  <rect x="60" y="80" width="780" height="540" rx="18" fill="url(#woodFloor)"/>
+  <g stroke="#8a5a2b" stroke-width="1" opacity="0.25">
+    <line x1="60" y1="130" x2="840" y2="130"/>
+    <line x1="60" y1="180" x2="840" y2="180"/>
+    <line x1="60" y1="230" x2="840" y2="230"/>
+    <line x1="60" y1="280" x2="840" y2="280"/>
+    <line x1="60" y1="330" x2="840" y2="330"/>
+    <line x1="60" y1="380" x2="840" y2="380"/>
+    <line x1="60" y1="430" x2="840" y2="430"/>
+    <line x1="60" y1="480" x2="840" y2="480"/>
+    <line x1="60" y1="530" x2="840" y2="530"/>
+    <line x1="60" y1="580" x2="840" y2="580"/>
+  </g>
+  <g stroke="#FFFFFF" stroke-width="5" fill="none">
+    <rect x="110" y="110" width="680" height="480"/>
+    <rect x="150" y="150" width="600" height="400"/>
+    <line x1="450" y1="110" x2="450" y2="590"/>
+    <line x1="110" y1="350" x2="810" y2="350"/>
+  </g>
+  <line x1="450" y1="150" x2="450" y2="550" stroke="#0F172A" stroke-width="6"/>
+  <rect x="410" y="150" width="80" height="10" fill="#0F172A"/>
+  <g fill="#16A34A">
+    <circle cx="450" cy="350" r="7"/>
+  </g>
+</svg>

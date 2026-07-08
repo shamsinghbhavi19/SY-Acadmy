@@ -1,0 +1,32 @@
+{
+  "name": "sachyani-badminton-academy-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API for SachYani Badminton Academy (contact inquiry service)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "badminton",
+    "academy",
+    "express",
+    "mongodb",
+    "rest-api"
+  ],
+  "author": "SachYani Badminton Academy",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "mongoose": "^8.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

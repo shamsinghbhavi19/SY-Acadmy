@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | SachYani Badminton Academy</title>
+<meta name="description" content="Browse courts and training moments from SachYani Badminton Academy in Muscat, Oman.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-inner">
+
+<!-- ======================= NAVBAR ======================= -->
+<header class="navbar">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="12" cy="7" r="3" fill="#FFFFFF"/>
+          <path d="M12 10 L6 21 L18 21 Z" fill="#F8FAFC"/>
+        </svg>
+      </span>
+      SachYani <span class="accent">Badminton</span> Academy
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ======================= PAGE HERO ======================= -->
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Gallery</span>
+    <h1>Courts &amp; Training Moments</h1>
+    <p>A closer look at the academy's facilities and the players who train here every week in Muscat, Oman.</p>
+    <div class="breadcrumb">
+      <a href="index.html">Home</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+      <span>Gallery</span>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= GALLERY ======================= -->
+<section>
+  <div class="container">
+
+    <div class="gallery-tabs reveal">
+      <button class="gallery-tab active" data-filter="all">All</button>
+      <button class="gallery-tab" data-filter="courts">Court Images</button>
+      <button class="gallery-tab" data-filter="training">Training Images</button>
+    </div>
+
+    <!-- Court Images -->
+    <div data-gallery-section="courts">
+      <div class="gallery-section-title reveal">
+        <h3>Court Images</h3>
+      </div>
+      <div class="gallery-big-grid">
+        <div class="gallery-item reveal" data-lightbox data-caption="Wooden court — main hall">
+          <img src="images/court-1.svg" alt="Wooden badminton court">
+          <div class="overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Wooden Court</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-1" data-lightbox data-caption="Synthetic court — evening session">
+          <img src="images/court-2.svg" alt="Synthetic badminton court">
+          <div class="overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Synthetic Court</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2" data-lightbox data-caption="Court lighting and boundary lines">
+          <img src="images/court-3.svg" alt="Academy court with professional lighting">
+          <div class="overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Court Lighting</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Training Images -->
+    <div data-gallery-section="training">
+      <div class="gallery-section-title reveal">
+        <h3>Training Images</h3>
+      </div>
+      <div class="gallery-big-grid">
+        <div class="gallery-item reveal" data-lightbox data-caption="Coach guiding a junior player">
+          <img src="images/training-1.svg" alt="Coach guiding a young player">
+          <div class="overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Coaching Session</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-1" data-lightbox data-caption="Footwork drills in progress">
+          <img src="images/training-2.svg" alt="Players practicing footwork drills">
+          <div class="overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Footwork Drills</span></div>
+        </div>
+        <div class="gallery-item reveal reveal-delay-2" data-lightbox data-caption="Group training session">
+          <img src="images/training-3.svg" alt="Group training session">
+          <div class="overlay"><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Group Training</span></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ======================= LIGHTBOX ======================= -->
+<div class="lightbox">
+  <button class="lightbox-close" aria-label="Close">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <button class="lightbox-prev" aria-label="Previous image">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+  <div class="lightbox-inner">
+    <img src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+  <button class="lightbox-next" aria-label="Next image">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+</div>
+
+<!-- ======================= FOOTER ======================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <span class="brand-mark">
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="12" cy="7" r="3" fill="#FFFFFF"/>
+              <path d="M12 10 L6 21 L18 21 Z" fill="#F8FAFC"/>
+            </svg>
+          </span>
+          SachYani <span class="accent">Badminton</span> Academy
+        </a>
+        <p>Professional badminton coaching in Muscat, Oman — building strong technique, footwork, and match intelligence at every level.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in Touch</h4>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.36 1.9.68 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.32 1.85.55 2.81.68A2 2 0 0122 16.92z"/></svg>
+          <span>xxxxx345678</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M4 6l8 7 8-7"/></svg>
+          <span>sachyani@gmail.com</span>
+        </div>
+        <div class="footer-contact-item" style="margin-top:2px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          <span>Muscat, Oman</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; <span id="year"></span> SachYani Badminton Academy. All rights reserved.</span>
+      <div class="socials">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 01-12.36 7.56L3 21l2.05-5.5A8.5 8.5 0 1121 11.5z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="js/script.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
